@@ -363,7 +363,7 @@ $('q-areas').innerHTML=LIT.map((l,i)=>`<label><input type="checkbox" id="q-a${i}
 $('gal').innerHTML=WORK.map(([f,c],i)=>`<figure><button type="button" data-i="${i}" aria-label="Enlarge photo: ${esc(c)}"><img src="img/${f}.jpg" alt="${esc(c)}"></button></figure>`).join('');
 
 /* Hero slideshow */
-const HERO=[['hero','Brick home with warm white lights along every roofline at night','center 62%'],['hero2','Home with lit rooflines and garage','center 55%'],['hero3','Home with full roofline and walkway lights','center 55%'],['hero4','Church facade outlined in lights','center 45%'],['hero5','Multi-gable roofline lit in warm white','center 40%']];
+const HERO=[['hero4','Church facade outlined in lights','center 45%'],['hero','Brick home with warm white lights along every roofline at night','center 62%'],['hero2','Home with lit rooflines and garage','center 55%'],['hero3','Home with full roofline and walkway lights','center 55%'],['hero5','Multi-gable roofline lit in warm white','center 40%']];
 const hero=$('hero');
 hero.innerHTML=HERO.map(([f,a,pos],i)=>`<img src="img/${f}.jpg" alt="${esc(a)}" style="object-position:${pos}"${i?' loading="lazy"':' class="on"'}>`).join('')+`<div class="dots">${HERO.map((h,i)=>`<button type="button" aria-label="Show photo ${i+1}"${i?'':' aria-current="true"'}></button>`).join('')}</div>`;
 const slides=[...hero.querySelectorAll('img')],dots=[...hero.querySelectorAll('.dots button')];
