@@ -166,6 +166,8 @@ footer{background:#070e25;color:#c3cce0;font-size:15px}
 .mbar a small{font-weight:500;font-size:12px;opacity:.8}
 .mbar a.q{background:#1b2b52;color:#fff}
 body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}}
+/* Temporary: while Netlify's free-plan badge shows, lift the phone buttons above it. Removes itself when the badge is gone. */
+@media(max-width:760px){html.nlb .mbar{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}html.nlb body{padding-bottom:calc(124px + env(safe-area-inset-bottom,0px))}}
 .revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr));gap:16px;margin-top:28px}
 .rev{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:0}
 .rev blockquote{margin:0 0 12px;font-size:17px}
@@ -335,6 +337,7 @@ const WORK=[
 ];
 const LIT=['Roofline','Trees','Bushes','Walkway','Wreaths or garland'];
 const $=id=>document.getElementById(id);
+{let n=0;const chk=()=>{const on=!!document.getElementById('nl-badge-frame');document.documentElement.classList.toggle('nlb',on);if(!on&&++n<20)setTimeout(chk,500);};chk();}
 
 /* Things Sal can fill in later. Empty means the section stays hidden. */
 const REVIEWS=[]; /* e.g. {text:'...',name:'Jane D.',town:'Baton Rouge'} */
