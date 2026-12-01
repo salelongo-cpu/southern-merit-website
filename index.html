@@ -10,10 +10,10 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Southern Merit Home Services | Christmas Light Installation">
 <meta property="og:description" content="Professional Christmas light installation in Baton Rouge and Lafayette. Free quotes by phone or in person.">
-<meta property="og:image" content="https://southernmerithomeservices.com/img/hero.jpg">
+<meta property="og:image" content="https://southernmerithomeservices.com/img/hero4.jpg">
 <meta property="og:url" content="https://southernmerithomeservices.com/">
 <link rel="canonical" href="https://southernmerithomeservices.com/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Southern Merit Home Services","url":"https://southernmerithomeservices.com/","logo":"https://southernmerithomeservices.com/img/logo.png","image":"https://southernmerithomeservices.com/img/hero.jpg","telephone":"+1-337-281-2211","email":"christian@southernmerithomeservices.com","description":"Professional Christmas light installation, season-long repairs, takedown and storage for homes, churches and businesses.","areaServed":[{"@type":"City","name":"Baton Rouge","containedInPlace":{"@type":"State","name":"Louisiana"}},{"@type":"City","name":"Lafayette","containedInPlace":{"@type":"State","name":"Louisiana"}}],"makesOffer":{"@type":"Offer","itemOffered":{"@type":"Service","name":"Christmas light installation"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Southern Merit Home Services","url":"https://southernmerithomeservices.com/","logo":"https://southernmerithomeservices.com/img/logo.png","image":"https://southernmerithomeservices.com/img/hero4.jpg","telephone":"+1-337-281-2211","email":"christian@southernmerithomeservices.com","description":"Professional Christmas light installation, season-long repairs, takedown and storage for homes, churches and businesses.","areaServed":[{"@type":"City","name":"Baton Rouge","containedInPlace":{"@type":"State","name":"Louisiana"}},{"@type":"City","name":"Lafayette","containedInPlace":{"@type":"State","name":"Louisiana"}}],"makesOffer":{"@type":"Offer","itemOffered":{"@type":"Service","name":"Christmas light installation"}}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -363,7 +363,7 @@ $('q-areas').innerHTML=LIT.map((l,i)=>`<label><input type="checkbox" id="q-a${i}
 $('gal').innerHTML=WORK.map(([f,c],i)=>`<figure><button type="button" data-i="${i}" aria-label="Enlarge photo: ${esc(c)}"><img src="img/${f}.jpg" alt="${esc(c)}"></button></figure>`).join('');
 
 /* Hero slideshow */
-const HERO=[['hero4','Church facade outlined in lights','center 45%'],['hero','Brick home with warm white lights along every roofline at night','center 62%'],['hero2','Home with lit rooflines and garage','center 55%'],['hero3','Home with full roofline and walkway lights','center 55%'],['hero5','Multi-gable roofline lit in warm white','center 40%']];
+const HERO=[['hero4','Church facade outlined in lights','center 45%'],['hero2','Home with lit rooflines and garage','center 55%'],['hero3','Home with full roofline and walkway lights','center 55%'],['hero5','Multi-gable roofline lit in warm white','center 40%']];
 const hero=$('hero');
 hero.innerHTML=HERO.map(([f,a,pos],i)=>`<img src="img/${f}.jpg" alt="${esc(a)}" style="object-position:${pos}"${i?' loading="lazy"':' class="on"'}>`).join('')+`<div class="dots">${HERO.map((h,i)=>`<button type="button" aria-label="Show photo ${i+1}"${i?'':' aria-current="true"'}></button>`).join('')}</div>`;
 const slides=[...hero.querySelectorAll('img')],dots=[...hero.querySelectorAll('.dots button')];
